@@ -90,7 +90,7 @@ This \(a\) is for **950nm wavelength**.
 5. Record output voltage readings.  
 6. Plot graph: **Received signal amplitude vs. Loop diameter**.  
 
----
+--- 
 
 ## TABULATION
 
